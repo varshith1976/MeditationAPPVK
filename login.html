@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Calm Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <div class="center-login">
+ 
+  <form onsubmit="return loginUser()">
+    <h1> Login to Calm Space </h1>
+    <input type="text" id="username" placeholder=  "Enter your name" required><br><br>
+    <input type="password" id="password" placeholder="Enter password" required><br><br>
+     <span class="toggle-password" onclick="togglePassword()">👁️</span> 
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+  <script>
+    function loginUser() {
+      const name = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (password === "123456") {  // simple password check
+        localStorage.setItem("user", name); // save user name
+        window.location.href = "home.html"; // go to home page
+      } else {
+        alert("Wrong password! Please try again.");
+      }
+      return false; // stop actual form submit
+    }
+  </script>
+
+  <script>
+function togglePassword() {
+  const passwordInput = document.getElementById("password");
+  const toggleIcon = document.querySelector(".toggle-password");
+  if (passwordInput.type === "password") {
+    passwordInput.type = "text";
+    toggleIcon.textContent = "🙈"; // icon when password is visible
+  } else {
+    passwordInput.type = "password";
+    toggleIcon.textContent = "👁️"; // hiddenicon when 
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motivational Quotes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Motivational Quotes</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="breathing.html"><i class="fas fa-spa"></i> Breathing</a>
+      <a href="music.html"><i class="fas fa-music"></i> Music</a>
+<a href="video.html"><i class="fas fa-play-circle"></i> Video</a>
+<a href="quotes.html"><i class="fas fa-quote-left"></i> Quotes</a>
+
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <main>
+  <div class="card">
+    <h3 id="quote" class="fade">Loading quote...</h3>
+  </div>
+</main>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+  <footer>
+    <p>Made with ❤️ by Varshith</p>
+  </footer>
+
+ <script>
+  const quotes = [
+    "Every day is a new beginning.",
+    "Breathe. Relax. You’ve got this.",
+    "Small steps every day lead to big results.",
+    "Stay positive, stay calm, stay strong.",
+    "Peace comes from within.",
+    "You are stronger than you think.",
+    "Let go of what you can’t control."
+    
+  ];
+
+  const quoteElement = document.getElementById('quote');
+
+  function showRandomQuote() {
+    // Hide quote
+    quoteElement.classList.remove('show');
+
+    // Wait a bit, then change text and fade in
+    setTimeout(() => {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      quoteElement.textContent = quotes[randomIndex];
+      quoteElement.classList.add('show');
+    }, 500);
+  }
+
+  // Add fade class initially
+  quoteElement.classList.add('fade');
+
+  // Show first quote immediately with fade
+  showRandomQuote();
+
+  // Change quote every 5 seconds
+  setInterval(showRandomQuote, 5000);
+</script>
+
+</body>
+</html>

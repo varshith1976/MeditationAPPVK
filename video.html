@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relaxing Video</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Relaxing Video</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="breathing.html"><i class="fas fa-spa"></i> Breathing</a>
+     <a href="music.html"><i class="fas fa-music"></i> Music</a>
+<a href="video.html"><i class="fas fa-play-circle"></i> Video</a>
+<a href="quotes.html"><i class="fas fa-quote-left"></i> Quotes</a>
+
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+ <main>
+  <h3>🌿 Watch relaxing videos</h3>
+  <br>
+<div class="video-card">
+    <p>Motivation Video</p>
+    <video width="300" height="200" controls>
+      <source src="breathe2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="video-card">
+    <p>Sleeping video</p>
+    <video width="300" height="200" controls>
+      <source src="breathe.mp4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="video-card">
+    <p>Nature Video</p>
+    <video width="300" height="200" controls>
+      <source src="nature.mp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  
+  <div class="video-card">
+    <p>Ocean video</p>
+    <video width="300" height="200" controls>
+      <source src="nature2.mp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+   <div class="video-card">
+    <p>Krishna flute video</p>
+    <video width="300" height="200" controls>
+      <source src="nature3.mp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="video-card">
+    <p>Meditation Video</p>
+    <video width="300" height="200" controls>
+      <source src="breathe3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+   <div class="video-card">
+    <p>Nature tune Video</p>
+    <video width="300" height="200" controls>
+      <source src="nature4.mp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+   <div class="video-card">
+    <p>Buddha meditation Video</p>
+    <video width="300" height="200" controls>
+      <source src="nature5.mp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  
+</main>
+
+  <footer>
+    <p>Made with ❤️ by Varshith</p>
+  </footer>
+  <script>
+    document.querySelectorAll('video').forEach(video => {
+      video.addEventListener('play', () => {
+        document.querySelectorAll('video').forEach(v => {
+          if (v !== video) v.pause();
+        });
+      });
+    });
+  </script>
+</body>
+</html>

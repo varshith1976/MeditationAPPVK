@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relaxing Music</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Relaxing Music</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="breathing.html"><i class="fas fa-spa"></i> Breathing</a>
+     <a href="music.html"><i class="fas fa-music"></i> Music</a>
+<a href="video.html"><i class="fas fa-play-circle"></i> Video</a>
+<a href="quotes.html"><i class="fas fa-quote-left"></i> Quotes</a>
+
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <br>
+  
+<main>
+ 
+  <h3>🎵 Listen to calming music</h3>
+
+  <div class="music-card">
+    <p>Relaxing Music</p>
+    
+    <audio controls>
+      <source src="relaxing.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+
+  <div class="music-card">
+    <p>Sleeping Music</p>
+    <audio controls>
+      <source src="relaxing2.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+
+  <div class="music-card">
+    <p>peacefull music</p>
+    <audio controls>
+      <source src="relaxing3.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+   
+  <div class="music-card">
+    <p>Om chanting</p>
+    <audio controls>
+      <source src="relaxing4.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+
+  <div class="music-card">
+    <p>Morning relaxation</p>
+    <audio controls>
+      <source src="relaxing5.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+
+  <div class="music-card">
+    <p>Focus Music</p>
+    <audio controls>
+      <source src="nature6.mp3.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+
+  <div class="music-card">
+    <p>Wave music</p>
+    <audio controls>
+      <source src="nature7.mp4" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+  </div>
+</main>
+
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <footer>
+    <p>Made with ❤️ by Varshith</p>
+  </footer>
+  <script>
+    document.querySelectorAll('audio').forEach(audio => {
+      audio.addEventListener('play', () => {
+        document.querySelectorAll('audio').forEach(a => {
+          if (a !== audio) a.pause();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
